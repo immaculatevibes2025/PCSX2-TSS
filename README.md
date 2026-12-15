@@ -1,5 +1,3 @@
-<p align="center"><img src=".github/tts/banner.png" alt="PCSX2-TTS: True Surround Sound" width="100%"></p>
-
 # PCSX2-TSS (True Surround Sound)
 
 PCSX2-TSS is a fork of [PCSX2](https://github.com/PCSX2/pcsx2), the PlayStation 2 emulator. It exists to show off surround sound that behaves more like a real PS2 connected to a home theatre receiver.
