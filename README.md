@@ -1,8 +1,8 @@
 <p align="center"><img src=".github/tts/banner.png" alt="PCSX2-TTS: True Surround Sound" width="100%"></p>
 
-# PCSX2-TTS (True Surround Sound)
+# PCSX2-TSS (True Surround Sound)
 
-PCSX2-TTS is a fork of [PCSX2](https://github.com/PCSX2/pcsx2), the PlayStation 2 emulator. It exists to show off surround sound that behaves more like a real PS2 connected to a home theatre receiver.
+PCSX2-TSS is a fork of [PCSX2](https://github.com/PCSX2/pcsx2), the PlayStation 2 emulator. It exists to show off surround sound that behaves more like a real PS2 connected to a home theatre receiver.
 
 > [!IMPORTANT]
 > **This fork is AI-coded.** The changes were written with Claude, an AI assistant. It is a showcase, **not meant to be merged into PCSX2**. PCSX2's contribution rules don't allow AI-generated contributions, and this fork respects that. Please don't open pull requests or issues about it on the official PCSX2 repository.
@@ -21,7 +21,7 @@ PCSX2-TTS is a fork of [PCSX2](https://github.com/PCSX2/pcsx2), the PlayStation 
 - **Supported Games Only** mode: uses Pro Logic II for the roughly 500 PS2 games known to support it, and plays everything else as plain stereo without upmixing it.
 
 ### Dolby Digital 5.1 and DTS 5.1 decoding
-- Real PS2 games send Dolby Digital and DTS over the optical (S/PDIF) output. PCSX2-TTS decodes those streams into discrete 5.1, as a receiver would.
+- Real PS2 games send Dolby Digital and DTS over the optical (S/PDIF) output. PCSX2-TSS decodes those streams into discrete 5.1, as a receiver would.
 - **Switches like a receiver.** It moves to Dolby Digital or DTS when a game starts sending it, and back to Pro Logic II or stereo when it stops. Examples: Dolby Digital FMVs in FFX-2, MGS2 and The Bouncer; DTS in SSX Tricky, GTA Vice City and Terminator 3.
 - Handles both S/PDIF output modes PS2 games use, including the one SSX Tricky and FFX-2 use, which stock PCSX2 plays as silence.
 - **Receiver behaviour:**
