@@ -1,11 +1,11 @@
-name: PCSX2-TTS Release
+name: PCSX2-TSS Release
 
 # Publishes a release from finished build runs: the Windows build plus the optional PS2 surround test program.
 on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Release tag (e.g. tts-v1)
+        description: Release tag (e.g. tss-v2)
         required: true
       windows_run:
         description: Run ID of the Windows Builds workflow to release
@@ -37,7 +37,7 @@ jobs:
       - name: Package
         run: |
           win=$(find dl/win -maxdepth 1 -mindepth 1 -type d ! -name '*symbols*' | head -1)
-          (cd "$win" && zip -qr "$GITHUB_WORKSPACE/out/PCSX2-TTS-windows-x64-avx2.zip" .)
+          (cd "$win" && zip -qr "$GITHUB_WORKSPACE/out/PCSX2-TSS-windows-x64-avx2.zip" .)
           elf=$(find dl/test -name 'surround-test.elf' | head -1)
           cp "$elf" out/surround-test.elf
           readme=$(find dl/test -name 'README*' | head -1)
@@ -46,4 +46,4 @@ jobs:
       - name: Create release
         run: |
           gh release create "${{ inputs.tag }}" -R "$REPO" --target "${{ github.sha }}" \
-            --title "PCSX2-TTS ${{ inputs.tag }}" --notes-file .github/tts/release-notes.md out/*
+            --title "PCSX2-TSS ${{ inputs.tag }}" --notes-file .github/tts/release-notes.md out/*
